@@ -12,7 +12,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.appmorpheus.polymnia",
-      "sha256_cert_fingerprints": ["AE:1C:A0:61:E1:5F:E0:0B:B2:3C:FE:59:17:62:D6:BB:EB:7B:DB:A9:29:6E:67:76:38:46:45:96:02:6E:02:17"]
+      "sha256_cert_fingerprints": ["AE:1C:A0:61:E1:5F:E0:0B:B2:3C:FE:59:17:62:D6:BB:EB:7B:DB:A9:29:6E:67:76:38:46:45:96:02:6E:02:17", "68:A6:81:FC:B4:45:19:3B:3D:53:96:BA:02:C5:FC:DF:A3:AF:A8:A8:EB:11:7B:D0:36:6B:4E:69:30:85:11:D7"]
     }
   }
 ]
